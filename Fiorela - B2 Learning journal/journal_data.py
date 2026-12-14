@@ -400,6 +400,7 @@ WRITING_CRITERIA = [
 # G. HOMEWORK & SELF-STUDY
 # =====================================================================================
 HOMEWORK = [
+    ("Classes 1–4", "Review sheet: read the 8 rules, then do page 2 without looking and check with the key", "pend", "send your answers by chat · see Materials"),
     ("Class 6", "Study guide Gerunds & infinitives: real sentences about YOUR life with verbs from boxes 1, 2 and 3", "pend", "send them by chat"),
     ("Class 5", "Speaking Part 2 pack: learn Version 2 (cue card), record it + exercises 1–6 + 1 new situation", "pend", "send 2 audios"),
     ("Holiday · Day 1", "Use of English Part 3 'Studying abroad' + 6 sentences with nobody / anybody / somebody", "done", "Part 3: 2 / 8 (up from 1 / 8) · sentences: nobody / anybody / somebody ✔"),
@@ -419,6 +420,8 @@ MATERIALS = [
          files=[("Study guide · gerunds & infinitives", "S06 - Study guide - Gerunds & infinitives.pdf")]),
     dict(cls="Class 5", topic="Speaking Part 2 · helping others", kahoot="",
          files=[("Speaking Part 2 pack (3 versions + practice)", "S05 - Speaking P2 pack - Helping others.pdf")]),
+    dict(cls="Classes 1–4", topic="Review of your most frequent mistakes", kahoot="",
+         files=[("Review sheet · 8 rules + practice + key", "S01-S04 - Review sheet.pdf")]),
     dict(cls="Class 4", topic="to vs for, make vs do, Speaking Part 2", kahoot="", files=[]),
     dict(cls="Class 3", topic="will vs would, word formation", kahoot="", files=[]),
     dict(cls="Class 2", topic="Past & future, linkers, word families", kahoot="", files=[]),
