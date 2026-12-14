@@ -416,9 +416,9 @@ HOMEWORK = [
 MATERIALS = [
     dict(cls="Class 7", topic="Essay (Writing Part 1)", kahoot=[('Kahoot · essay language', 'https://create.kahoot.it/share/s07-14-dec-2026-essay-language/87e2fc33-dcab-4d4a-94cb-bba0261d43e0')],
          files=[("Essay toolkit & plan", "S07 - Essay toolkit & plan.pdf")]),
-    dict(cls="Class 6", topic="Gerunds & infinitives", kahoot=[('Kahoot · gerunds & infinitives', 'https://create.kahoot.it/share/s06-gerunds-infinitives/54563e74-f611-47a9-aad3-3ef7de0173cc'), ('Kahoot · ALL the verbs (play alone)', 'https://create.kahoot.it/share/s06-homework-gerunds-infinitives-all-verbs-play-alone/2856bd7e-709c-4cea-b948-9e00ae389d20')],
+    dict(cls="Class 6", topic="Gerunds & infinitives", kahoot=[('Kahoot · gerunds & infinitives', 'https://create.kahoot.it/share/s06-gerunds-infinitives/54563e74-f611-47a9-aad3-3ef7de0173cc'), ('Kahoot · ALL the verbs · play alone, no account needed', 'https://kahoot.it/challenge/06671369?challenge-id=0d7512b5-eb55-4ce7-95ba-c919ebe91bf4_1797287690744')],
          files=[("Study guide · gerunds & infinitives", "S06 - Study guide - Gerunds & infinitives.pdf")]),
-    dict(cls="Class 5", topic="Speaking Part 2 · helping others", kahoot=[('Kahoot · nobody vs anybody, verb patterns', 'https://create.kahoot.it/share/s05-writing-speaking-feedback-nobody-vs-anybody-verb-patterns/d99c39ff-6c0e-4b36-abc3-7c5fcf26bb41'), ('Kahoot · holiday review (play alone)', 'https://create.kahoot.it/share/s05-homework-holiday-review-play-alone/46e44801-966b-4e28-83db-d6abced9e789')],
+    dict(cls="Class 5", topic="Speaking Part 2 · helping others", kahoot=[('Kahoot · nobody vs anybody, verb patterns', 'https://create.kahoot.it/share/s05-writing-speaking-feedback-nobody-vs-anybody-verb-patterns/d99c39ff-6c0e-4b36-abc3-7c5fcf26bb41'), ('Kahoot · holiday review · play alone, no account needed', 'https://kahoot.it/challenge/02241142?challenge-id=0d7512b5-eb55-4ce7-95ba-c919ebe91bf4_1797287655995')],
          files=[("Speaking Part 2 pack (3 versions + practice)", "S05 - Speaking P2 pack - Helping others.pdf")]),
     dict(cls="Classes 1–4", topic="Review of your most frequent mistakes", kahoot="",
          files=[("Review sheet · 8 rules + practice + key", "S01-S04 - Review sheet.pdf")]),
