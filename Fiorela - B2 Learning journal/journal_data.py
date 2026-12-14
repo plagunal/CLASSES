@@ -412,20 +412,20 @@ HOMEWORK = [
     ("Class 2", "Listening Part 1 (official sample paper)", "done", "4 / 8"),
     ("Class 1", "Video comment", "done", ""),
 ]
-# Class materials shown to Fio. "file" = PDF copied to CLASSES/fio/materials/ ; "kahoot" = link (paste when Pamela sends it).
+# Class materials shown to Fio. "file" = PDF copied to CLASSES/fio/materials/ ; "kahoot" = list of (label, link).
 MATERIALS = [
-    dict(cls="Class 7", topic="Essay (Writing Part 1)", kahoot="",
+    dict(cls="Class 7", topic="Essay (Writing Part 1)", kahoot=[('Kahoot · essay language', 'https://create.kahoot.it/share/s07-14-dec-2026-essay-language/87e2fc33-dcab-4d4a-94cb-bba0261d43e0')],
          files=[("Essay toolkit & plan", "S07 - Essay toolkit & plan.pdf")]),
-    dict(cls="Class 6", topic="Gerunds & infinitives", kahoot="",
+    dict(cls="Class 6", topic="Gerunds & infinitives", kahoot=[('Kahoot · gerunds & infinitives', 'https://create.kahoot.it/share/s06-gerunds-infinitives/54563e74-f611-47a9-aad3-3ef7de0173cc'), ('Kahoot · ALL the verbs (play alone)', 'https://create.kahoot.it/share/s06-homework-gerunds-infinitives-all-verbs-play-alone/2856bd7e-709c-4cea-b948-9e00ae389d20')],
          files=[("Study guide · gerunds & infinitives", "S06 - Study guide - Gerunds & infinitives.pdf")]),
-    dict(cls="Class 5", topic="Speaking Part 2 · helping others", kahoot="",
+    dict(cls="Class 5", topic="Speaking Part 2 · helping others", kahoot=[('Kahoot · nobody vs anybody, verb patterns', 'https://create.kahoot.it/share/s05-writing-speaking-feedback-nobody-vs-anybody-verb-patterns/d99c39ff-6c0e-4b36-abc3-7c5fcf26bb41'), ('Kahoot · holiday review (play alone)', 'https://create.kahoot.it/share/s05-homework-holiday-review-play-alone/46e44801-966b-4e28-83db-d6abced9e789')],
          files=[("Speaking Part 2 pack (3 versions + practice)", "S05 - Speaking P2 pack - Helping others.pdf")]),
     dict(cls="Classes 1–4", topic="Review of your most frequent mistakes", kahoot="",
          files=[("Review sheet · 8 rules + practice + key", "S01-S04 - Review sheet.pdf")]),
-    dict(cls="Class 4", topic="to vs for, make vs do, Speaking Part 2", kahoot="", files=[]),
-    dict(cls="Class 3", topic="will vs would, word formation", kahoot="", files=[]),
-    dict(cls="Class 2", topic="Past & future, linkers, word families", kahoot="", files=[]),
-    dict(cls="Class 1", topic="Diagnostic", kahoot="", files=[]),
+    dict(cls="Class 4", topic="to vs for, make vs do, Speaking Part 2", kahoot=[('Kahoot · advice & trips, to vs for, make vs do', 'https://create.kahoot.it/share/s04-advice-trips-to-vs-for-make-vs-do/22b96695-2f5e-4cf5-b7ae-f5c7b7d427b4')], files=[]),
+    dict(cls="Class 3", topic="will vs would, word formation", kahoot=[('Kahoot · will vs would, although, word formation', 'https://create.kahoot.it/share/s03-will-vs-would-although-word-formation/4d2a4447-5d20-4ae8-b5a4-bd101357f0b2')], files=[]),
+    dict(cls="Class 2", topic="Past & future, linkers, word families", kahoot=[('Kahoot · past & future, linkers, word families', 'https://create.kahoot.it/share/s02-past-future-linkers-word-families/8e404b96-f468-4feb-8b91-03185952b5c4')], files=[]),
+    dict(cls="Class 1", topic="Diagnostic", kahoot=[('Kahoot · diagnostic review', 'https://create.kahoot.it/share/s01-diagnostic-review/2587dbad-58c7-4039-af12-6d42350f0db0')], files=[]),
 ]
 
 SELF_STUDY = [
