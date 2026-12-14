@@ -411,6 +411,20 @@ HOMEWORK = [
     ("Class 2", "Listening Part 1 (official sample paper)", "done", "4 / 8"),
     ("Class 1", "Video comment", "done", ""),
 ]
+# Class materials shown to Fio. "file" = PDF copied to CLASSES/fio/materials/ ; "kahoot" = link (paste when Pamela sends it).
+MATERIALS = [
+    dict(cls="Class 7", topic="Essay (Writing Part 1)", kahoot="",
+         files=[("Essay toolkit & plan", "S07 - Essay toolkit & plan.pdf")]),
+    dict(cls="Class 6", topic="Gerunds & infinitives", kahoot="",
+         files=[("Study guide · gerunds & infinitives", "S06 - Study guide - Gerunds & infinitives.pdf")]),
+    dict(cls="Class 5", topic="Speaking Part 2 · helping others", kahoot="",
+         files=[("Speaking Part 2 pack (3 versions + practice)", "S05 - Speaking P2 pack - Helping others.pdf")]),
+    dict(cls="Class 4", topic="to vs for, make vs do, Speaking Part 2", kahoot="", files=[]),
+    dict(cls="Class 3", topic="will vs would, word formation", kahoot="", files=[]),
+    dict(cls="Class 2", topic="Past & future, linkers, word families", kahoot="", files=[]),
+    dict(cls="Class 1", topic="Diagnostic", kahoot="", files=[]),
+]
+
 SELF_STUDY = [
     "Tap **My mistakes** and test yourself: can you say the correct version before you look?",
     "Learn 5 word families a week: say all the forms aloud",

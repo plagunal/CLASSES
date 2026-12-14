@@ -214,6 +214,18 @@ def sec_writing():
     return "\n".join(out)
 
 
+def sec_materials():
+    out = ['<h2 id="materials">Class materials</h2>',
+           '<p class="why">Your worksheets and Kahoots for each class. Tap to open; the PDFs also work on your tablet without internet once downloaded.</p>']
+    for m in D.MATERIALS:
+        links = [f'<li>📄 <a href="materials/{html.escape(f)}" target="_blank" rel="noopener">{md(t)}</a></li>' for t, f in m["files"]]
+        if m.get("kahoot"):
+            links.append(f'<li>🎮 <a href="{html.escape(m["kahoot"])}" target="_blank" rel="noopener">Kahoot · practise again</a></li>')
+        body = "<ul>" + "".join(links) + "</ul>" if links else '<p class="why">Everything for this class is in its recap.</p>'
+        out.append(f'<div class="card"><h3 class="sub">{md(m["cls"])} · {md(m["topic"])}</h3>{body}</div>')
+    return "\n".join(out)
+
+
 def sec_homework():
     out = ['<h2 id="homework">Homework &amp; self-study</h2><div class="card">']
     for cls, task, st, note in D.HOMEWORK:
@@ -327,9 +339,9 @@ JS = """
 
 def build():
     fams, rows = word_families(), scores()
-    nav = [("recaps", "Class recaps"), ("mistakes", "My mistakes"), ("vocab", "Vocabulary"), ("uoe", "Grammar &amp; UoE"),
+    nav = [("recaps", "Class recaps"), ("materials", "Materials"), ("mistakes", "My mistakes"), ("vocab", "Vocabulary"), ("uoe", "Grammar &amp; UoE"),
            ("speaking", "Speaking"), ("writing", "Writing"), ("homework", "Homework"), ("progress", "Progress")]
-    body = "\n".join([sec_recaps(), sec_mistakes(), sec_vocab(fams), sec_uoe(), sec_speaking(),
+    body = "\n".join([sec_recaps(), sec_materials(), sec_mistakes(), sec_vocab(fams), sec_uoe(), sec_speaking(),
                       sec_writing(), sec_homework(), sec_progress(rows)])
     page = f"""<!DOCTYPE html>
 <html lang="en-GB">
