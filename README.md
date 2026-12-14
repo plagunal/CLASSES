@@ -11,3 +11,7 @@ Cuaderno de aprendizaje de Fiorela (B2 First).
 - `fio/index.html` es una copia del cuaderno, que se ve en https://plagunal.github.io/CLASSES/fio/
 - Lleva la etiqueta `noindex` para que Google no la muestre en búsquedas.
 - Se actualiza después de cada clase junto con la carpeta del cuaderno.
+
+## Vocabulario B1–C2 (GitHub Pages)
+- `vocabulario/` tiene las flashcards de cada nivel: https://plagunal.github.io/CLASSES/vocabulario/
+- Son copias de los archivos `Flashcards B1/B2/C1/C2.html` de las carpetas `3 - Grammar & vocabulary` de CAMBRIDGE EXAMS (con la etiqueta viewport añadida para tablet y celular).
