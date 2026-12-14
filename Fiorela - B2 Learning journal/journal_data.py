@@ -168,7 +168,7 @@ RECAPS = [
 
 # What is planned for the next class (shown as a "Next class" card). Empty list = no card.
 NEXT_CLASS = dict(
-    num=7, date="Mon 14 Dec 2026 · face to face", title="Your first B2 essay (Writing Part 1)",
+    num=7, date="Mon 14 Dec 2026 · online", title="Your first B2 essay (Writing Part 1)",
     items=["Kahoot: your gerund & infinitive mistakes", "We check your sentences (boxes 1, 2, 3)",
            "We close your first writing: the last 7 corrections",
            "The essay: question + 2 notes + YOUR idea · 140–190 words · how the examiner marks it",
