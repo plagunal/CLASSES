@@ -9,7 +9,7 @@ NEVER put teacher-only information here (exam-level decision, fees, scale conver
 Word families and scores are read automatically from the Excel files: don't copy them here.
 """
 
-UPDATED_AFTER = "Class 7 (Mon 14 Dec 2026)"
+UPDATED_AFTER = "Class 8 (Wed 16 Dec 2026)"
 
 # =====================================================================================
 # A. CLASS RECAPS  (newest first is done by the builder; just append a new dict)
@@ -183,15 +183,41 @@ RECAPS = [
         pending=[],
         homework=[("Finish the essay 'Schools & healthy living' and type it", "done"),
                   ("Sentences with verbs from boxes 1, 2, 3 (Class 6)", "done")],
-    )
+    ),
+    dict(
+        num=8, date="Wed 16 Dec 2026 · online", title="Your essay: 3 wins & 3 fixes · although, despite, whereas",
+        status="done",
+        learned=[("Your homework", "3 wins (36 / 38 gerund & infinitive patterns · 5 / 5 essay paragraphs · 17 / 22 linkers) and 3 fixes (empathetic · past for finished events · no *the* for general ideas)"),
+                 ("Contrast", "**although** + subject + verb · **despite / in spite of** + noun or -ing · **however,** starts a new sentence · **whereas** compares two things"),
+                 ("Reading numbers", "140–190 → *from 140 to 190* · *between 140 and 190*"),
+                 ("Linkers with a job", "**besides** = además · **therefore** = por lo tanto (a result, not a contrast)")],
+        vocab=["besides = además", "therefore = por lo tanto", "despite / in spite of = a pesar de", "whereas = mientras que",
+               "mind = me molesta (not 'pensar')", "a place (university) = vacante", "recovery = recuperación",
+               "consistent = constante", "empathetic = empático/a", "go home (no 'to')"],
+        grammar=["**Although** + subject + verb: *Although I studied a lot, I failed.*",
+                 "**Despite** + noun / -ing: *Despite studying a lot, I failed.*",
+                 "*Concluding* is an adjective → to finish an essay use **In conclusion,**"],
+        examples=["Although I was tired, I finished my essay.", "Despite the rain, we went to the beach.",
+                  "I like tea, whereas my sister likes coffee.", "I didn't study. Therefore, I failed the test."],
+        mistakes=[("~~I mind helping street dogs~~ (you love it!)", "++I love helping street dogs++", "*mind* = me molesta"),
+                  ("~~a vacant in my career~~", "++a place on my degree course++", "false friend: vacante"),
+                  ("~~my recuperation~~", "++my recovery++", "false friend: recuperación"),
+                  ("~~I advice you~~", "++I advise you++", "advise = verb · advice = noun"),
+                  ("~~more constant~~", "++more consistent++", "false friend: constante"),
+                  ("~~go to home~~", "++go home++", "no *to* before home")],
+        tips=["When you write *although*, check: is there a subject + verb after it? If not, use **despite**."],
+        practice=["Your homework feedback · your essay marks · contrast linkers"],
+        pending=["Use of English Part 1 (multiple choice) → Class 9", "Kahoot S08 → start of Class 9"],
+        homework=[("Correct your essay: fix the words in red in the pictures Pamela sent you", "pend")],
+    ),
 ]
 
 # What is planned for the next class (shown as a "Next class" card). Empty list = no card.
 NEXT_CLASS = dict(
-    num=8, date="Wed 16 Dec 2026 · online", title="Your essay: feedback · Use of English Part 1",
-    items=["Kahoot: essay language", "Your essay: what the examiner sees (4 marks)",
-           "the or no the? · purpose: to / so that", "Fix your essay: 10 sentences",
-           "NEW: Use of English Part 1 (multiple choice)"],
+    num=9, date="date to confirm · online", title="Use of English Part 1 · your corrected essay",
+    items=["Kahoot: your essay & Part 1 collocations", "Your corrected essay: what you fixed alone",
+           "NEW: Use of English Part 1 (multiple choice) · 'Healthy habits start at school'",
+           "8 collocations to keep: play a role, take part in, set up, deal with…"],
 )
 
 # =====================================================================================
@@ -439,6 +465,7 @@ WRITING_CRITERIA = [
 # G. HOMEWORK & SELF-STUDY
 # =====================================================================================
 HOMEWORK = [
+    ("Class 8", "Correct your essay: fix the words in red in the pictures Pamela sent you", "pend", "send it back by chat / Google Doc"),
     ("Class 7", "Finish your essay 'Schools & healthy living' and type it in our Google Doc", "done", "9 / 20 · feedback in Class 8 · see Writing"),
     ("Classes 1–4", "Review sheet: read the 8 rules, then do page 2 without looking and check with the key", "pend", "send your answers by chat · see Materials"),
     ("Class 6", "Study guide Gerunds & infinitives: real sentences about YOUR life with verbs from boxes 1, 2 and 3", "done", "38 sentences · the pattern is right in 36! · feedback in Class 8"),
@@ -454,6 +481,7 @@ HOMEWORK = [
 ]
 # Class materials shown to Fio. "file" = PDF copied to CLASSES/fio/materials/ ; "kahoot" = list of (label, link).
 MATERIALS = [
+    dict(cls="Class 8", topic="Your essay: 3 wins & 3 fixes · although, despite, whereas", kahoot="", files=[]),
     dict(cls="Class 7", topic="Essay (Writing Part 1)", kahoot=[('Kahoot · essay language', 'https://create.kahoot.it/share/s07-14-dec-2026-essay-language/87e2fc33-dcab-4d4a-94cb-bba0261d43e0')],
          files=[("Essay toolkit & plan", "S07 - Essay toolkit & plan.pdf")]),
     dict(cls="Class 6", topic="Gerunds & infinitives", kahoot=[('Kahoot · gerunds & infinitives', 'https://create.kahoot.it/share/s06-gerunds-infinitives/54563e74-f611-47a9-aad3-3ef7de0173cc'), ('Kahoot · ALL the verbs · play alone, no account needed', 'https://kahoot.it/challenge/06671369?challenge-id=0d7512b5-eb55-4ce7-95ba-c919ebe91bf4_1797287690744')],
