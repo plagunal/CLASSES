@@ -182,7 +182,7 @@ RECAPS = [
         practice=["Model essay in the Exam Booster (p. 56) · plan and first paragraphs of your essay in our Google Doc"],
         pending=[],
         homework=[("Finish the essay 'Schools & healthy living' and type it", "done"),
-                  ("Sentences with verbs from boxes 1, 2, 3 (Class 6)", "pend")],
+                  ("Sentences with verbs from boxes 1, 2, 3 (Class 6)", "done")],
     )
 ]
 
@@ -198,6 +198,15 @@ NEXT_CLASS = dict(
 # F. MY MISTAKES  (self-test: tap to see the answer). times = how often we've seen it
 # =====================================================================================
 MISTAKES = [
+    dict(w="two people with patient and empty · emotional satisfaction and empty", r="they seem patient and **empathetic** · **empathy**",
+         why="*empty* = vacío. Family: **empathy** (n) · **empathetic** (adj) · **empathise** (v).", times=3,
+         better="A good doctor is patient and empathetic.", practice="Nurses need a lot of ___ . (empatía)"),
+    dict(w="I decide to… · I manage to get… · I offer to buy… · I give up going to the gym since one month", r="I**'ve decided** · I **managed** · I **offered** · I **gave up**… **a month ago**",
+         why="It already happened → past simple (or present perfect). Not the present.", times=2,
+         better="Last year I managed to get a place at university.", practice="Yesterday I ___ (offer) to help my sister."),
+    dict(w="more constant with exercise · a vacant in my career · my recuperation", r="more **consistent** · a **place** on my **degree** course · my **recovery**",
+         why="False friends: constante = consistent · vacante = place · carrera = degree · recuperación = recovery.", times=1,
+         better="I want to be more consistent with my skincare.", practice="After the operation, her ___ was fast. (recuperación)"),
     dict(w="the schools should give information (schools in general)", r="**schools** should give information",
          why="General idea → no *the*. Same as *people* (everybody) / *the people* (a specific group).", times=2,
          better="Schools should teach teenagers how to cook.", practice="___ people need 8 hours of sleep. (the / –)"),
@@ -432,8 +441,8 @@ WRITING_CRITERIA = [
 HOMEWORK = [
     ("Class 7", "Finish your essay 'Schools & healthy living' and type it in our Google Doc", "done", "9 / 20 · feedback in Class 8 · see Writing"),
     ("Classes 1–4", "Review sheet: read the 8 rules, then do page 2 without looking and check with the key", "pend", "send your answers by chat · see Materials"),
-    ("Class 6", "Study guide Gerunds & infinitives: real sentences about YOUR life with verbs from boxes 1, 2 and 3", "pend", "send them by chat"),
-    ("Class 5", "Speaking Part 2 pack: learn Version 2 (cue card), record it + exercises 1–6 + 1 new situation", "pend", "send 2 audios"),
+    ("Class 6", "Study guide Gerunds & infinitives: real sentences about YOUR life with verbs from boxes 1, 2 and 3", "done", "38 sentences · the pattern is right in 36! · feedback in Class 8"),
+    ("Class 5", "Speaking Part 2 pack: learn Version 2 (cue card), record it + exercises 1–6 + 1 new situation", "pend", "exercises 1, 2, 3, 5 ✔ (feedback in Class 8) · still to send: exercise 4 + 2 audios"),
     ("Holiday · Day 1", "Use of English Part 3 'Studying abroad' + 6 sentences with nobody / anybody / somebody", "done", "Part 3: 2 / 8 (up from 1 / 8) · sentences: nobody / anybody / somebody ✔"),
     ("Holiday · Day 2", "Record 3 Speaking Part 1 answers (20–30 s) + 1 minute Speaking Part 2 (the 2 photos)", "pend", "send 4 audios"),
     ("Holiday · Day 3", "NEW: Use of English Part 2 'Becoming a doctor' + review Kahoot", "pend", "Part 2: 5 / 8 ✔ · Kahoot screenshot still to send"),
