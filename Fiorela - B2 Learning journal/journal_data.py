@@ -9,7 +9,7 @@ NEVER put teacher-only information here (exam-level decision, fees, scale conver
 Word families and scores are read automatically from the Excel files: don't copy them here.
 """
 
-UPDATED_AFTER = "Class 6 (Sat 12 Dec 2026)"
+UPDATED_AFTER = "Class 7 (Mon 14 Dec 2026)"
 
 # =====================================================================================
 # A. CLASS RECAPS  (newest first is done by the builder; just append a new dict)
@@ -164,22 +164,52 @@ RECAPS = [
         pending=[],
         homework=[("Study guide Gerunds & infinitives: write REAL sentences about YOUR life with verbs from boxes 1, 2 and 3 (-ing · to · person + to)", "pend")],
     ),
+    dict(
+        num=7, date="Mon 14 Dec 2026 · online", title="Your first B2 essay (Writing Part 1) · the or no the?",
+        status="done",
+        learned=[("The essay", "a question + 2 notes + **your own idea** · 140–190 words · your opinion with reasons"),
+                 ("The 5-paragraph plan", "introduction · note 1 · note 2 · your idea · conclusion (no new ideas)"),
+                 ("people or the people?", "**People** need exercise (everybody, in general) · **The people** in my class are friendly (a specific group)"),
+                 ("ad / advert / advertisement", "a message that sells a product: *junk food adverts on TV*")],
+        vocab=["an advert / an ad (informal) · an advertisement (formal)", "advertise (v) · advertising (n)",
+               "junk food", "stay fit and healthy", "a balanced diet", "In my opinion, · Firstly, · In addition, · However, · In conclusion,"],
+        grammar=["General idea → **no the**: *Schools should teach…* · *People need…*",
+                 "Specific → **the**: *The school near my house…*"],
+        examples=["People who eat junk food every day often get ill.", "There are too many adverts for sweets on TV.",
+                  "In my opinion, schools should teach teenagers how to cook."],
+        mistakes=[],
+        tips=["Plan for **5 minutes** before you write: one point + one reason + one example per paragraph."],
+        practice=["Model essay in the Exam Booster (p. 56) · plan and first paragraphs of your essay in our Google Doc"],
+        pending=[],
+        homework=[("Finish the essay 'Schools & healthy living' and type it", "done"),
+                  ("Sentences with verbs from boxes 1, 2, 3 (Class 6)", "pend")],
+    )
 ]
 
 # What is planned for the next class (shown as a "Next class" card). Empty list = no card.
 NEXT_CLASS = dict(
-    num=7, date="Mon 14 Dec 2026 · online", title="Your first B2 essay (Writing Part 1)",
-    items=["Kahoot: your gerund & infinitive mistakes", "We check your sentences (boxes 1, 2, 3)",
-           "We close your first writing: the last 7 corrections",
-           "The essay: question + 2 notes + YOUR idea · 140–190 words · how the examiner marks it",
-           "The 5-paragraph plan · model essay in the Exam Booster",
-           "We plan an essay together and write the first 2 paragraphs"],
+    num=8, date="Wed 16 Dec 2026 · online", title="Your essay: feedback · Use of English Part 1",
+    items=["Kahoot: essay language", "Your essay: what the examiner sees (4 marks)",
+           "the or no the? · purpose: to / so that", "Fix your essay: 10 sentences",
+           "NEW: Use of English Part 1 (multiple choice)"],
 )
 
 # =====================================================================================
 # F. MY MISTAKES  (self-test: tap to see the answer). times = how often we've seen it
 # =====================================================================================
 MISTAKES = [
+    dict(w="the schools should give information (schools in general)", r="**schools** should give information",
+         why="General idea → no *the*. Same as *people* (everybody) / *the people* (a specific group).", times=2,
+         better="Schools should teach teenagers how to cook.", practice="___ people need 8 hours of sleep. (the / –)"),
+    dict(w="they can giving · you can not doing", r="they **can give** · you **cannot do**",
+         why="can / should / must + base form (no -ing). *cannot* is one word.", times=1,
+         better="You cannot study well if you are tired.", practice="Schools can ___ (teach) healthy habits."),
+    dict(w="sustainable alimentation · lessons of fisic education", r="**healthy eating / a balanced diet** · **PE (physical education) lessons**",
+         why="False friends: *alimentación* = diet / eating · *educación física* = PE.", times=1,
+         better="A balanced diet keeps you healthy.", practice="We have ___ lessons twice a week. (sport at school)"),
+    dict(w="and they done stay sick · for the students can be good", r="**so that** they do not get ill · **so that** students can feel better",
+         why="Purpose with a person + verb → **so that** + subject + verb. (to + verb when there is no new subject)", times=1,
+         better="I study every day so that I can pass the exam.", practice="Schools have psychologists ___ students can talk about their problems."),
     dict(w="she was so comprehensive (my teacher)", r="she was very **understanding**",
          why="False friend: *comprensiva* = understanding. *comprehensive* = completo.", times=1,
          better="My mum is very understanding.", practice="A good doctor is patient and ___ ."),
@@ -373,12 +403,12 @@ PARAPHRASE = ["It's a kind of…", "It's similar to…", "It's something you use
 # E. WRITING
 # =====================================================================================
 WRITING_DONE = dict(
-    title="Describe a person who has influenced your life (80–100 words)",
-    note="Diagnostic task (not a B2 exam task)",
-    scores=[("1st draft", "8 / 20"), ("2nd draft (your self-correction)", "9 / 20 · you fixed 9 of 16 marks alone")],
-    still=["We fix these together in the next class (5 minutes), then we close this task:",
-           "nobody (not anybody) can replace a mother", "medicine (not medicament)",
-           "an irreplaceable person", "one idea per sentence + full stop (no comma between 2 sentences)"],
+    title="Essay 1 · Schools & healthy living (Writing Part 1, 140–190 words)",
+    note="Your first real exam task · 208 words",
+    scores=[("Diagnostic writing (closed)", "8 → 9 / 20"), ("Essay 1", "9 / 20 · Content 3 · Communicative Achievement 2 · Organisation 2 · Language 2")],
+    still=["We fix it together in Class 8, then you write a 2nd draft:",
+           "schools (not *the schools*) for a general idea", "can + base form: *they can give*, *you cannot do*",
+           "so that + subject + verb: *so that they do not get ill*", "a comma after a linker: *Firstly,* · *For example,*"],
 )
 WRITING_TYPES = [
     ("Essay", "Part 1 · compulsory", "140–190 words · give your opinion on a topic + 2 given ideas + your own idea",
@@ -400,6 +430,7 @@ WRITING_CRITERIA = [
 # G. HOMEWORK & SELF-STUDY
 # =====================================================================================
 HOMEWORK = [
+    ("Class 7", "Finish your essay 'Schools & healthy living' and type it in our Google Doc", "done", "9 / 20 · feedback in Class 8 · see Writing"),
     ("Classes 1–4", "Review sheet: read the 8 rules, then do page 2 without looking and check with the key", "pend", "send your answers by chat · see Materials"),
     ("Class 6", "Study guide Gerunds & infinitives: real sentences about YOUR life with verbs from boxes 1, 2 and 3", "pend", "send them by chat"),
     ("Class 5", "Speaking Part 2 pack: learn Version 2 (cue card), record it + exercises 1–6 + 1 new situation", "pend", "send 2 audios"),
