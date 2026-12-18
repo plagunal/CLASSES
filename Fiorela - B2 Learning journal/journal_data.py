@@ -231,17 +231,20 @@ RECAPS = [
                   ("~~such boring class~~", "++such a boring class++", "such + a + adjective + noun")],
         tips=["Part 1 is a vocabulary test: write collocations as chunks in your notebook (take part in, pay attention to, cope with)."],
         practice=["Use of English Parts 1–4 · Reading Parts 5–7 (short versions)"],
-        pending=["Listening Parts 2–4, Writing Part 2 and Speaking Parts 3–4 from the exam tour → next classes"],
-        homework=[("Reading Part 5: Ana's first month (worksheet in Materials)", "pend")],
+        pending=["Writing Part 2 and Speaking Parts 3–4 → Class 10", "Listening → later, with the Exam Booster"],
+        homework=[("Reading Part 5: Ana's first month (worksheet in Materials) · copy the words that gave you each answer", "pend"),
+                  ("Collocation notebook: 1 real sentence with take part in · pay attention to · cope with · such a … that · by taxi · at night · on alternate days", "pend"),
+                  ("1-minute audio: the last time you went to the doctor (use the past: went, said, told me…)", "pend")],
     ),
 ]
 
 # What is planned for the next class (shown as a "Next class" card). Empty list = no card.
 NEXT_CLASS = dict(
-    num=10, date="Mon 21 Dec 2026 · online", title="Use of English Part 1 · Speaking Part 3",
-    items=["Kahoot: your essay & collocations", "Your corrected essay and Reading Part 5 homework",
-           "Use of English Part 1 in depth: collocations you need (you got 0 / 3, so this is our focus!)",
-           "Speaking Part 3: talk and decide together (suggest, agree, decide)"],
+    num=10, date="Mon 21 Dec 2026 · online", title="Use of English Part 1 · Writing Part 2 · Speaking Parts 3 & 4",
+    items=["Kahoot: your essay & collocations · your corrected essay",
+           "Use of English Part 1 with an official test (you got 0 / 3, so this is our focus!)",
+           "Writing Part 2: email, article, review, report",
+           "Speaking Part 3 (talk and decide together) and Part 4 (discussion)"],
 )
 
 # =====================================================================================
@@ -496,6 +499,8 @@ WRITING_CRITERIA = [
 # =====================================================================================
 HOMEWORK = [
     ("Class 9", "Reading Part 5: Ana's first month", "pend", "worksheet in Materials"),
+    ("Class 9", "Collocation notebook: 7 real sentences (take part in, pay attention to, cope with, such a … that, by taxi, at night, on alternate days)", "pend", "send them in the chat"),
+    ("Class 9", "1-minute audio: the last time you went to the doctor (past tenses)", "pend", "send it on WhatsApp"),
     ("Class 8", "Correct your essay: fix the words in red in the pictures Pamela sent you", "pend", "send it back by chat / Google Doc"),
     ("Class 7", "Finish your essay 'Schools & healthy living' and type it in our Google Doc", "done", "9 / 20 · feedback in Class 8 · see Writing"),
     ("Classes 1–4", "Review sheet: read the 8 rules, then do page 2 without looking and check with the key", "pend", "send your answers by chat · see Materials"),
