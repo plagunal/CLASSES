@@ -231,7 +231,7 @@ RECAPS = [
                   ("~~such boring class~~", "++such a boring class++", "such + a + adjective + noun")],
         tips=["Part 1 is a vocabulary test: write collocations as chunks in your notebook (take part in, pay attention to, cope with)."],
         practice=["Use of English Parts 1–4 · Reading Parts 5–7 (short versions)"],
-        pending=["Writing Part 2 and Speaking Parts 3–4 → Class 10", "Listening → later, with the Exam Booster"],
+        pending=["Writing Part 2 and Speaking Parts 3–4 → Class 10 (Sat 19 Dec)", "Listening → later, with the Exam Booster"],
         homework=[("Reading Part 5: Ana's first month (worksheet in Materials) · copy the words that gave you each answer", "pend"),
                   ("Collocation notebook: 1 real sentence with take part in · pay attention to · cope with · such a … that · by taxi · at night · on alternate days", "pend"),
                   ("1-minute audio: the last time you went to the doctor (use the past: went, said, told me…)", "pend")],
@@ -240,7 +240,7 @@ RECAPS = [
 
 # What is planned for the next class (shown as a "Next class" card). Empty list = no card.
 NEXT_CLASS = dict(
-    num=10, date="Mon 21 Dec 2026 · online", title="Use of English Part 1 · Writing Part 2 · Speaking Parts 3 & 4",
+    num=10, date="Sat 19 Dec 2026 · online", title="Use of English Part 1 · Writing Part 2 · Speaking Parts 3 & 4",
     items=["Kahoot: your essay & collocations · your corrected essay",
            "Use of English Part 1 with an official test (you got 0 / 3, so this is our focus!)",
            "Writing Part 2: email, article, review, report",
