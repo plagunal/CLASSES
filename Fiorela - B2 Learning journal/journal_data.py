@@ -240,11 +240,11 @@ RECAPS = [
 
 # What is planned for the next class (shown as a "Next class" card). Empty list = no card.
 NEXT_CLASS = dict(
-    num=10, date="Sat 19 Dec 2026 · online", title="Use of English Part 1 · Writing Part 2 · Speaking Parts 3 & 4",
+    num=10, date="Sat 19 Dec 2026 · online", title="Writing Part 2 (informal email) · Speaking Parts 3 & 4",
     items=["Kahoot: your essay & collocations · your corrected essay",
-           "Use of English Part 1 with an official test (you got 0 / 3, so this is our focus!)",
-           "Writing Part 2: email, article, review, report",
-           "Speaking Part 3 (talk and decide together) and Part 4 (discussion)"],
+           "Writing Part 2: the informal email (Exam Booster) · plan an email to a friend",
+           "Speaking Part 3 (talk and decide together) and Part 4 (discussion) · topic: health and fitness",
+           "Next: Use of English Part 1 with an official test (Class 11)"],
 )
 
 # =====================================================================================
