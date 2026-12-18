@@ -214,11 +214,11 @@ RECAPS = [
 
 # What is planned for the next class (shown as a "Next class" card). Empty list = no card.
 NEXT_CLASS = dict(
-    num=9, date="Thu 17 Dec 2026 · online", title="Use of English Part 1 · Speaking Part 3",
-    items=["Kahoot: your essay & Part 1 collocations", "Your corrected essay: what you fixed alone",
-           "NEW: Use of English Part 1 (multiple choice) · 'Healthy habits start at school'",
-           "8 collocations to keep: play a role, take part in, set up, deal with…",
-           "NEW: Speaking Part 3 · talk and decide together (suggest, agree, decide)"],
+    num=9, date="Fri 18 Dec 2026 · online", title="Exam tour: every part you haven't seen",
+    items=["Use of English Part 1 (multiple choice) and Part 4 (key word transformations)",
+           "Reading Part 5 (long text), Part 6 (gapped text), Part 7 (multiple matching)",
+           "Listening Part 2 (sentence completion), Part 3 (five speakers), Part 4 (interview)",
+           "Writing Part 2: email, article, review, report · Speaking Part 3 and Part 4"],
 )
 
 # =====================================================================================
@@ -482,7 +482,7 @@ HOMEWORK = [
 ]
 # Class materials shown to Fio. "file" = PDF copied to CLASSES/fio/materials/ ; "kahoot" = list of (label, link).
 MATERIALS = [
-    dict(cls="Class 9", topic="Use of English Part 1 · Speaking Part 3", kahoot="", files=[("Homework · Use of English Part 1 · Volunteering abroad", "S09 - Homework - Use of English Part 1.pdf")]),
+    dict(cls="Class 9", topic="Exam tour: every part you haven't seen", kahoot="", files=[]),
     dict(cls="Class 8", topic="Your essay: 3 wins & 3 fixes · although, despite, whereas", kahoot="", files=[]),
     dict(cls="Class 7", topic="Essay (Writing Part 1)", kahoot=[('Kahoot · essay language', 'https://create.kahoot.it/share/s07-14-dec-2026-essay-language/87e2fc33-dcab-4d4a-94cb-bba0261d43e0')],
          files=[("Essay toolkit & plan", "S07 - Essay toolkit & plan.pdf")]),
