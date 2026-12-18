@@ -9,7 +9,7 @@ NEVER put teacher-only information here (exam-level decision, fees, scale conver
 Word families and scores are read automatically from the Excel files: don't copy them here.
 """
 
-UPDATED_AFTER = "Class 8 (Wed 16 Dec 2026)"
+UPDATED_AFTER = "Class 9 (Fri 18 Dec 2026)"
 
 # =====================================================================================
 # A. CLASS RECAPS  (newest first is done by the builder; just append a new dict)
@@ -210,21 +210,50 @@ RECAPS = [
         pending=["Use of English Part 1 (multiple choice) → Class 9", "Kahoot S08 → start of Class 9"],
         homework=[("Correct your essay: fix the words in red in the pictures Pamela sent you", "pend")],
     ),
+    dict(
+        num=9, date="Fri 18 Dec 2026 · online", title="Exam tour: Reading & Use of English (all 7 parts)",
+        status="done",
+        learned=[("The exam map", "Reading & Use of English has **7 parts** in 1 h 15 min. Today you saw every one of them."),
+                 ("Your results", "Part 1 **0 / 3** (you didn't know the words: we need collocations!) · Part 4 **2 / 3** (very close) · Part 6 **2 / 2** · Part 7 **2 / 3** (you corrected yourself)"),
+                 ("Prepositions", "**at** + clock time (*at 9 o'clock*) · **by** taxi / bus / car · **at** night"),
+                 ("Finishing a list", "**and so on** · **something like that** · **and things like that**")],
+        vocab=["take part in = participar", "pay attention to = prestar atención", "cope with = arreglárselas con",
+               "on alternate days = un día sí y un día no", "and so on = etcétera", "something like that = algo así",
+               "see = ver (sin intención)", "watch = mirar (TV, una película, un partido)", "look at = mirar (con intención)"],
+        grammar=["**such** + a + adjective + noun: *It was such a boring class.* · **so** + adjective: *The class was so boring.*",
+                 "**tell** + person: *The doctor told me to rest.* · **say** + something: *The doctor said it was nothing.*"],
+        examples=["The class starts at 9 o'clock.", "I go to university by taxi.", "I can't sleep at night.",
+                  "I go to the gym on alternate days.", "I watched a film, but I didn't see the end."],
+        mistakes=[("~~to the 9 o'clock~~", "++at 9 o'clock++", "*at* + clock time"),
+                  ("~~in the taxi~~ (how you travel)", "++by taxi++", "*by* + transport"),
+                  ("~~in the night~~", "++at night++", "fixed phrase"),
+                  ("~~doctor say to me~~", "++the doctor told me++", "past · *tell* + person"),
+                  ("~~such boring class~~", "++such a boring class++", "such + a + adjective + noun")],
+        tips=["Part 1 is a vocabulary test: write collocations as chunks in your notebook (take part in, pay attention to, cope with)."],
+        practice=["Use of English Parts 1–4 · Reading Parts 5–7 (short versions)"],
+        pending=["Listening Parts 2–4, Writing Part 2 and Speaking Parts 3–4 from the exam tour → next classes"],
+        homework=[("Reading Part 5: Ana's first month (worksheet in Materials)", "pend")],
+    ),
 ]
 
 # What is planned for the next class (shown as a "Next class" card). Empty list = no card.
 NEXT_CLASS = dict(
-    num=9, date="Fri 18 Dec 2026 · online", title="Exam tour: every part you haven't seen",
-    items=["Use of English Part 1 (multiple choice) and Part 4 (key word transformations)",
-           "Reading Part 5 (long text), Part 6 (gapped text), Part 7 (multiple matching)",
-           "Listening Part 2 (sentence completion), Part 3 (five speakers), Part 4 (interview)",
-           "Writing Part 2: email, article, review, report · Speaking Part 3 and Part 4"],
+    num=10, date="Mon 21 Dec 2026 · online", title="Use of English Part 1 · Speaking Part 3",
+    items=["Kahoot: your essay & collocations", "Your corrected essay and Reading Part 5 homework",
+           "Use of English Part 1 in depth: collocations you need (you got 0 / 3, so this is our focus!)",
+           "Speaking Part 3: talk and decide together (suggest, agree, decide)"],
 )
 
 # =====================================================================================
 # F. MY MISTAKES  (self-test: tap to see the answer). times = how often we've seen it
 # =====================================================================================
 MISTAKES = [
+    dict(w="to the 9 o'clock · in the taxi · in the night", r="**at** 9 o'clock · **by** taxi · **at** night",
+         why="Fixed prepositions: **at** + clock time · **by** + transport · **at** night.", times=1,
+         better="I go to university by taxi and the class starts at 9 o'clock.", practice="I never study ___ night."),
+    dict(w="It was such boring class.", r="It was **such a** boring class.",
+         why="**such + a + adjective + noun** · **so + adjective** (The class was so boring).", times=1,
+         better="It was such a long day that I went to bed early.", practice="It was ___ ___ good film that I watched it twice."),
     dict(w="two people with patient and empty · emotional satisfaction and empty", r="they seem patient and **empathetic** · **empathy**",
          why="*empty* = vacío. Family: **empathy** (n) · **empathetic** (adj) · **empathise** (v).", times=3,
          better="A good doctor is patient and empathetic.", practice="Nurses need a lot of ___ . (empatía)"),
@@ -466,6 +495,7 @@ WRITING_CRITERIA = [
 # G. HOMEWORK & SELF-STUDY
 # =====================================================================================
 HOMEWORK = [
+    ("Class 9", "Reading Part 5: Ana's first month", "pend", "worksheet in Materials"),
     ("Class 8", "Correct your essay: fix the words in red in the pictures Pamela sent you", "pend", "send it back by chat / Google Doc"),
     ("Class 7", "Finish your essay 'Schools & healthy living' and type it in our Google Doc", "done", "9 / 20 · feedback in Class 8 · see Writing"),
     ("Classes 1–4", "Review sheet: read the 8 rules, then do page 2 without looking and check with the key", "pend", "send your answers by chat · see Materials"),
@@ -482,7 +512,7 @@ HOMEWORK = [
 ]
 # Class materials shown to Fio. "file" = PDF copied to CLASSES/fio/materials/ ; "kahoot" = list of (label, link).
 MATERIALS = [
-    dict(cls="Class 9", topic="Exam tour: every part you haven't seen", kahoot="", files=[]),
+    dict(cls="Class 9", topic="Exam tour: Reading & Use of English", kahoot="", files=[("Homework · Reading Part 5 · Ana's first month", "S09 - Homework - Reading Part 5.pdf")]),
     dict(cls="Class 8", topic="Your essay: 3 wins & 3 fixes · although, despite, whereas", kahoot="", files=[]),
     dict(cls="Class 7", topic="Essay (Writing Part 1)", kahoot=[('Kahoot · essay language', 'https://create.kahoot.it/share/s07-14-dec-2026-essay-language/87e2fc33-dcab-4d4a-94cb-bba0261d43e0')],
          files=[("Essay toolkit & plan", "S07 - Essay toolkit & plan.pdf")]),
