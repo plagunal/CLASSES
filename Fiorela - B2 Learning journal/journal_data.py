@@ -9,7 +9,7 @@ NEVER put teacher-only information here (exam-level decision, fees, scale conver
 Word families and scores are read automatically from the Excel files: don't copy them here.
 """
 
-UPDATED_AFTER = "Class 10 (Sat 19 Dec 2026)"
+UPDATED_AFTER = "Class 11 (Mon 21 Dec 2026)"
 
 # =====================================================================================
 # A. CLASS RECAPS  (newest first is done by the builder; just append a new dict)
@@ -252,18 +252,35 @@ RECAPS = [
         tips=["Read the questions BEFORE you listen: underline the key words.",
               "Wrong options often use the SAME words as the audio. The right answer uses DIFFERENT words with the same meaning."],
         practice=["Exam Booster · Listening Parts 1, 2, 3 and 4"],
-        pending=["Your Listening scores → next class", "Writing Part 2 and Speaking Parts 3–4 → Class 11 (Mon 21 Dec)"],
+        pending=["Checking your Listening answers → Class 12 (Tue 22 Dec)", "Writing Part 2 → done in Class 11 ✔"],
         homework=[],
+    ),
+    dict(
+        num=11, date="Mon 21 Dec 2026 · online", title="Writing Part 2: the informal email",
+        status="partly",
+        learned=[("Writing Part 2", "you **choose 1 of 3 tasks** (email, article, review, report…) · **140–190 words** · about 40 minutes."),
+                 ("The informal email", "write to a friend: **Hi Rob,** · answer ALL his questions · end with **Write soon / Best wishes**."),
+                 ("Giving advice", "*I'd recommend + -ing* · *It's worth + -ing* · *If I were you, I'd…* · *Why don't you…?* · *How about + -ing?*"),
+                 ("Informal language", "contractions (*I've, we'll*) · *I reckon* · *Plus,* · *Do you fancy…?* · *Should be fun!*")],
+        vocab=["I reckon = creo / me parece", "Plus, = además (informal)", "Do you fancy + -ing? = ¿te provoca…?",
+               "It's worth seeing = vale la pena verlo", "pretty good = bastante bueno"],
+        grammar=["*It's worth* + **-ing**: It's worth **visiting** the market.", "*If I were you, I'd* + verb: If I were you, I'd **go** in July."],
+        examples=["Hi Rob, great to hear from you!", "If I were you, I'd go to the festival in June. Plus, it's not too hot then."],
+        mistakes=[("~~in the night~~", "++at night++", "fixed phrase: **at** night (3rd time!)")],
+        tips=["Before you write, **tick every question** in your friend's email: each one needs an answer.",
+              "Informal ≠ careless: still use paragraphs and linkers."],
+        practice=["Exam Booster pp. 62–63 · Writing Part 2: informal email"],
+        pending=["Speaking Parts 3–4 (health) → Class 12", "Checking your Listening answers (Exam Booster Parts 1–4) → Class 12"],
+        homework=[("Write your reply email to Rob (Exam Booster p. 63) · 140–190 words", "pend")],
     ),
 ]
 
 # What is planned for the next class (shown as a "Next class" card). Empty list = no card.
 NEXT_CLASS = dict(
-    num=11, date="Mon 21 Dec 2026 · online", title="Writing Part 2 (informal email) · Speaking Parts 3 & 4",
-    items=["Kahoot: your essay & collocations · your corrected essay",
-           "Writing Part 2: the informal email (Exam Booster) · plan an email to a friend",
-           "Speaking Part 3 (talk and decide together) and Part 4 (discussion) · topic: health and fitness",
-           "After today you have tried EVERY part of the exam! 🎉"],
+    num=12, date="Tue 22 Dec 2026 · online", title="Your Listening answers · your email · Speaking Parts 3 & 4",
+    items=["Check your Listening answers (Exam Booster Parts 1–4): why each answer is right",
+           "Your email to Rob: 3 wins & 3 fixes",
+           "Speaking Part 3 (talk and decide together) and Part 4 (discussion) · topic: health and fitness"],
 )
 
 # =====================================================================================
@@ -271,7 +288,7 @@ NEXT_CLASS = dict(
 # =====================================================================================
 MISTAKES = [
     dict(w="to the 9 o'clock · in the taxi · in the night", r="**at** 9 o'clock · **by** taxi · **at** night",
-         why="Fixed prepositions: **at** + clock time · **by** + transport · **at** night.", times=1,
+         why="Fixed prepositions: **at** + clock time · **by** + transport · **at** night.", times=3,
          better="I go to university by taxi and the class starts at 9 o'clock.", practice="I never study ___ night."),
     dict(w="It was such boring class.", r="It was **such a** boring class.",
          why="**such + a + adjective + noun** · **so + adjective** (The class was so boring).", times=1,
@@ -517,6 +534,7 @@ WRITING_CRITERIA = [
 # G. HOMEWORK & SELF-STUDY
 # =====================================================================================
 HOMEWORK = [
+    ("Class 11", "Write your reply email to Rob (Exam Booster p. 63 exam task) · 140–190 words", "pend", "type it in our Google Doc"),
     ("Class 9", "Reading Part 5: Ana's first month", "pend", "worksheet in Materials"),
     ("Class 9", "Collocation notebook: 7 real sentences (take part in, pay attention to, cope with, such a … that, by taxi, at night, on alternate days)", "pend", "send them in the chat"),
     ("Class 9", "1-minute audio: the last time you went to the doctor (past tenses)", "pend", "send it on WhatsApp"),
@@ -536,6 +554,7 @@ HOMEWORK = [
 ]
 # Class materials shown to Fio. "file" = PDF copied to CLASSES/fio/materials/ ; "kahoot" = list of (label, link).
 MATERIALS = [
+    dict(cls="Class 11", topic="Writing Part 2: the informal email (Exam Booster)", kahoot="", files=[]),
     dict(cls="Class 10", topic="Exam tour: Listening Parts 1–4 (Exam Booster)", kahoot="", files=[]),
     dict(cls="Class 9", topic="Exam tour: Reading & Use of English", kahoot="", files=[("Homework · Reading Part 5 · Ana's first month", "S09 - Homework - Reading Part 5.pdf")]),
     dict(cls="Class 8", topic="Your essay: 3 wins & 3 fixes · although, despite, whereas", kahoot="", files=[]),
