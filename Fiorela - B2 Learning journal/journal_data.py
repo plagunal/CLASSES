@@ -9,7 +9,7 @@ NEVER put teacher-only information here (exam-level decision, fees, scale conver
 Word families and scores are read automatically from the Excel files: don't copy them here.
 """
 
-UPDATED_AFTER = "Class 9 (Fri 18 Dec 2026)"
+UPDATED_AFTER = "Class 10 (Sat 19 Dec 2026)"
 
 # =====================================================================================
 # A. CLASS RECAPS  (newest first is done by the builder; just append a new dict)
@@ -231,20 +231,39 @@ RECAPS = [
                   ("~~such boring class~~", "++such a boring class++", "such + a + adjective + noun")],
         tips=["Part 1 is a vocabulary test: write collocations as chunks in your notebook (take part in, pay attention to, cope with)."],
         practice=["Use of English Parts 1–4 · Reading Parts 5–7 (short versions)"],
-        pending=["Writing Part 2 and Speaking Parts 3–4 → Class 10 (Sat 19 Dec)", "Listening → later, with the Exam Booster"],
+        pending=["Writing Part 2 and Speaking Parts 3–4 → Class 11 (Mon 21 Dec)", "Listening → done in Class 10 (Exam Booster)"],
         homework=[("Reading Part 5: Ana's first month (worksheet in Materials) · copy the words that gave you each answer", "pend"),
                   ("Collocation notebook: 1 real sentence with take part in · pay attention to · cope with · such a … that · by taxi · at night · on alternate days", "pend"),
                   ("1-minute audio: the last time you went to the doctor (use the past: went, said, told me…)", "pend")],
+    ),
+    dict(
+        num=10, date="Sat 19 Dec 2026 · online", title="Exam tour: Listening Parts 1–4 (Exam Booster)",
+        status="done",
+        learned=[("The Listening paper", "**4 parts** · about 40 minutes · you hear everything **twice**."),
+                 ("Part 1", "8 short extracts · 3 options (A, B, C) · listen for the speaker's **attitude or opinion**, not only words."),
+                 ("Part 2", "1 speaker · 10 gaps · write the **exact words** you hear · check your **spelling**."),
+                 ("Part 3", "5 speakers · choose from 8 options (3 are extra) · listen for the **idea**, not the same words."),
+                 ("Part 4", "an interview · 7 questions · 3 options · the answer is often **after** a 'but' or 'actually'.")],
+        vocab=["actually = en realidad", "in the end = al final", "however = sin embargo", "although = aunque"],
+        grammar=[],
+        examples=["I thought it would be easy, but actually it was really hard.",
+                  "In the end, we decided to stay at home."],
+        mistakes=[],
+        tips=["Read the questions BEFORE you listen: underline the key words.",
+              "Wrong options often use the SAME words as the audio. The right answer uses DIFFERENT words with the same meaning."],
+        practice=["Exam Booster · Listening Parts 1, 2, 3 and 4"],
+        pending=["Your Listening scores → next class", "Writing Part 2 and Speaking Parts 3–4 → Class 11 (Mon 21 Dec)"],
+        homework=[],
     ),
 ]
 
 # What is planned for the next class (shown as a "Next class" card). Empty list = no card.
 NEXT_CLASS = dict(
-    num=10, date="Sat 19 Dec 2026 · online", title="Writing Part 2 (informal email) · Speaking Parts 3 & 4",
+    num=11, date="Mon 21 Dec 2026 · online", title="Writing Part 2 (informal email) · Speaking Parts 3 & 4",
     items=["Kahoot: your essay & collocations · your corrected essay",
            "Writing Part 2: the informal email (Exam Booster) · plan an email to a friend",
            "Speaking Part 3 (talk and decide together) and Part 4 (discussion) · topic: health and fitness",
-           "Next: Use of English Part 1 with an official test (Class 11)"],
+           "After today you have tried EVERY part of the exam! 🎉"],
 )
 
 # =====================================================================================
@@ -517,6 +536,7 @@ HOMEWORK = [
 ]
 # Class materials shown to Fio. "file" = PDF copied to CLASSES/fio/materials/ ; "kahoot" = list of (label, link).
 MATERIALS = [
+    dict(cls="Class 10", topic="Exam tour: Listening Parts 1–4 (Exam Booster)", kahoot="", files=[]),
     dict(cls="Class 9", topic="Exam tour: Reading & Use of English", kahoot="", files=[("Homework · Reading Part 5 · Ana's first month", "S09 - Homework - Reading Part 5.pdf")]),
     dict(cls="Class 8", topic="Your essay: 3 wins & 3 fixes · although, despite, whereas", kahoot="", files=[]),
     dict(cls="Class 7", topic="Essay (Writing Part 1)", kahoot=[('Kahoot · essay language', 'https://create.kahoot.it/share/s07-14-dec-2026-essay-language/87e2fc33-dcab-4d4a-94cb-bba0261d43e0')],
