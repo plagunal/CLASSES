@@ -271,7 +271,7 @@ RECAPS = [
               "Informal ≠ careless: still use paragraphs and linkers."],
         practice=["Exam Booster pp. 62–63 · Writing Part 2: informal email"],
         pending=["Speaking Parts 3–4 (health) → Class 12", "Checking your Listening answers (Exam Booster Parts 1–4) → Class 12"],
-        homework=[("Write your reply email to Rob (Exam Booster p. 63) · 140–190 words", "pend")],
+        homework=[("Write your reply email to Rob (Exam Booster p. 63) · 140–190 words", "pend"), ("Listening Parts 1–4 (Exam Booster, unit 1): finish them and bring your answers", "pend")],
     ),
 ]
 
@@ -536,6 +536,7 @@ WRITING_CRITERIA = [
 # =====================================================================================
 HOMEWORK = [
     ("Class 11", "Write your reply email to Rob (Exam Booster p. 63 exam task) · 140–190 words", "pend", "type it in our Google Doc"),
+    ("Class 11", "Listening Parts 1–4 (Exam Booster, unit 1): finish them and bring your answers", "pend", "we check them in Class 12"),
     ("Class 9", "Reading Part 5: Ana's first month", "pend", "worksheet in Materials"),
     ("Class 9", "Collocation notebook: 7 real sentences (take part in, pay attention to, cope with, such a … that, by taxi, at night, on alternate days)", "pend", "send them in the chat"),
     ("Class 9", "1-minute audio: the last time you went to the doctor (past tenses)", "pend", "send it on WhatsApp"),
