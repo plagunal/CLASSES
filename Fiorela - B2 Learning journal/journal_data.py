@@ -277,10 +277,11 @@ RECAPS = [
 
 # What is planned for the next class (shown as a "Next class" card). Empty list = no card.
 NEXT_CLASS = dict(
-    num=12, date="Tue 22 Dec 2026 · online", title="Your Listening answers · your email · Speaking Parts 3 & 4",
-    items=["Check your Listening answers (Exam Booster Parts 1–4): why each answer is right",
-           "Your email to Rob: 3 wins & 3 fixes",
-           "Speaking Part 3 (talk and decide together) and Part 4 (discussion) · topic: health and fitness"],
+    num=12, date="Tue 22 Dec 2026 · online", title="Your Listening answers · Speaking Parts 3 & 4",
+    items=["Your email to Rob: check it + fix 5 sentences",
+           "Listening Parts 1–4 (Exam Booster): your score + WHY each answer is right",
+           "Speaking Part 3 (talk and decide together) and Part 4 (discussion) · topic: health and fitness",
+           "After today you have tried EVERY part of the exam! 🎉"],
 )
 
 # =====================================================================================
